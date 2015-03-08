@@ -3,7 +3,7 @@
 
 ## Control Center
 * [Intro](./ControlCenter-Intro)
-* [Data & Data Access]
+* [Data & Data Access](./Data-DataAccess)
 
 ## Manager
 * [Intro](./Manager-Intro)
