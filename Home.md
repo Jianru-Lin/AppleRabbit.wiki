@@ -2,11 +2,13 @@
 * [Architecture](./Architecture)
 
 ## Control Center
+* [Works](./ControlCenter-Works)
 * [Data Access Protocol](./Data-Access-Protocol)
 * [Data Type](./Data-Type)
 * [View & Update](./View-&-Update)
 
 ## Manager
+* [Works](./Manager-Works)
 * [UI Model](./UI-Model)
 
 ## Worker
