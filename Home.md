@@ -2,15 +2,16 @@
 * [Architecture](./Architecture)
 
 ## Control Center
-* [Intro](./ControlCenter-Intro)
-* [Data & Data Access](./Data-DataAccess)
+* [Introduction](./Control-Center-Introduction)
+* [Data Access Protocol](./Control-Center-Data-Access-Protocol)
+* [Data Type](./Control-Center-Data-Type)
 
 ## Manager
-* [Intro](./Manager-Intro)
-* [UI Model](./UI-Model)
+* [Introduction](./Manager-Introduction)
+* [UI Abstraction](./UI-Abstraction)
 
 ## Worker
-* [Intro](./Worker-Intro)
+* [Introduction](./Worker-Introduction)
 
 ## Worker Agency
-* [Intro](./WorkerAgency-Intro)
+* [Introduction](./WorkerAgency-Introduction)
